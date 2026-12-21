@@ -1,0 +1,98 @@
+<resources>
+    <string name="toy_summary">Zabawki na ruch dla Glyph Matrix</string>
+
+    <string name="games">Gry</string>
+    <string name="toys">Zabawki</string>
+    <string name="settings">Ustawienia</string>
+    <string name="play">Zagraj na Glyph Matrix</string>
+    <string name="stop">Zatrzymaj</string>
+    <string name="stop_playing">Zatrzymaj: %1$s</string>
+    <string name="name_best">%1$s · rekord %2$d</string>
+    <string name="channel">Gra na Glyph Matrix</string>
+    <string name="now_playing">Na Glyph Matrix: %1$s</string>
+    <string name="unsupported">Gry działają tylko na Nothing Phone (4a) Pro. Na tym telefonie możesz obejrzeć podglądy.</string>
+
+    <string name="use_always_on">Ustaw jako zabawkę Always-on</string>
+    <string name="is_always_on">✓ Wybrana jako Always-on</string>
+    <string name="always_on_changed">Zabawka Always-on: %1$s</string>
+    <string name="always_on_title">Jeszcze jeden krok</string>
+    <string name="always_on_steps">Zapisano: %1$s. Teraz wybierz Dot Arcade jako Always-on Glyph Toy w ustawieniach Nothing.\n\nZabawka działa cały czas, więc zużywa więcej baterii.</string>
+    <string name="always_on_path">Ustawienia > Glyph Interface > Flip to Glyph > Always-on Glyph Toy</string>
+    <string name="open_settings">Otwórz ustawienia</string>
+    <string name="open_always_on">Ustawienia Always-on Glyph Toy</string>
+    <string name="later">Później</string>
+
+    <string name="brightness">Jasność</string>
+    <string name="vibration">Wibracje w grach i zabawkach</string>
+    <string name="source">Kod źródłowy na GitHubie</string>
+    <string name="about">Dot Arcade %1$s\nDarmowy projekt hobbystyczny, niezwiązany z Nothing. Bez reklam, śledzenia i dostępu do internetu.</string>
+
+    <string name="how_to_play">Jak grać</string>
+    <string name="how_to_play_text">1. Wybierz grę i dotknij „Zagraj”.\n2. Odwróć telefon tak, żeby Glyph Matrix była przed Tobą.\n3. Potrząśnij. Po odliczaniu 3-2-1 steruj przechylaniem.\n4. Na koniec zobaczysz wynik. Potrząśnij, żeby zagrać jeszcze raz.\n5. Koniec grania? Dotknij „Zatrzymaj”, a wróci Twoja zwykła zabawka Always-on.\n\nPodczas odliczania trzymaj telefon wygodnie: to będzie pozycja neutralna.</string>
+    <string name="got_it">Jasne</string>
+
+    <string name="meteors">Meteory</string>
+    <string name="meteors_help">Przechylaj w lewo i w prawo, żeby omijać spadające meteory.</string>
+    <string name="catcher">Łapacz</string>
+    <string name="catcher_help">Łap punkty, omijaj migające krzyżyki. Trzy zgubione punkty kończą grę.</string>
+    <string name="snake">Wąż</string>
+    <string name="snake_help">Zjadaj punkty i nie wjedź w siebie. Przez krawędzie można przechodzić.</string>
+    <string name="maze">Labirynt</string>
+    <string name="maze_help">Dojdź do migającego wyjścia, zanim minie czas. Każdy labirynt dodaje 5 sekund.</string>
+    <string name="chase">Pościg</string>
+    <string name="chase_help">Zbieraj punkty i uciekaj przed krzyżykiem. Od 8 punktów goni Cię drugi.</string>
+    <string name="bricks">Cegiełki</string>
+    <string name="bricks_help">Odbijaj piłkę i zbij mur. Masz trzy piłki.</string>
+    <string name="flutter">Trzepot</string>
+    <string name="flutter_help">Krótko przechyl górą od siebie, żeby machnąć skrzydłami. Przelatuj przez szczeliny.</string>
+    <string name="tunnel">Tunel</string>
+    <string name="tunnel_help">Trzymaj się korytarza, który coraz bardziej przyspiesza.</string>
+    <string name="echo">Echo</string>
+    <string name="echo_help">Zapamiętaj strzałki i powtórz: opuszczaj krawędź, którą wskazuje strzałka. Między ruchami wróć do środka.</string>
+    <string name="safe">Sejf</string>
+    <string name="safe_help">Obracaj telefon jak pokrętło. Właściwa cyfra klika mocniej: przytrzymaj ją sekundę. Wymaga wibracji.</string>
+    <string name="hoops">Kosz</string>
+    <string name="hoops_help">Przechylaj, żeby celować, potrząśnij, żeby rzucić. Trzy pudła kończą grę.</string>
+    <string name="paint">Kolorowanka</string>
+    <string name="paint_help">Zapal wszystkie diody, zanim minie czas, i uciekaj przed krzyżykami.</string>
+
+    <string name="ball">Kulka</string>
+    <string name="ball_help">Przechylaj telefon, żeby toczyć kulkę.</string>
+    <string name="sand">Piasek</string>
+    <string name="sand_help">Przechyl telefon i patrz, jak sypią się ziarenka.</string>
+    <string name="water">Woda</string>
+    <string name="water_help">Przechylaj telefon, żeby woda chlupała.</string>
+    <string name="collector">Zbieracz</string>
+    <string name="collector_help">Wtaczaj kulkę w punkty. Bez końca i bez przegranej.</string>
+    <string name="dice">Kostka</string>
+    <string name="dice_help">Potrząśnij, żeby rzucić.</string>
+    <string name="spinner">Bączek</string>
+    <string name="spinner_help">Szybko obróć telefon jak kierownicę, żeby go rozkręcić.</string>
+    <string name="hourglass">Klepsydra</string>
+    <string name="hourglass_help">Odmierza 1, 3, 5 albo 10 minut. Potrząśnij, żeby zmienić czas, odwróć, żeby zacząć od nowa.</string>
+    <string name="level">Poziomica</string>
+    <string name="level_help">Działa na płasko i w pionie. Potrząśnij, żeby zobaczyć kąt w stopniach.</string>
+    <string name="newton">Kołyska Newtona</string>
+    <string name="newton_help">Przechyl albo potrząśnij, żeby wprawić kulki w ruch.</string>
+    <string name="pet">Zwierzak</string>
+    <string name="pet_help">Zasypia, gdy leży w spokoju, i budzi się po podniesieniu. Nie potrząsaj nim za mocno!</string>
+    <string name="oracle">Wyrocznia</string>
+    <string name="oracle_help">Zadaj pytanie w myślach i potrząśnij.</string>
+    <string name="fireworks">Fajerwerki</string>
+    <string name="fireworks_help">Potrząśnij, żeby wystrzelić. Im mocniej, tym większy wybuch.</string>
+
+    <string-array name="oracle_answers">
+        <item>TAK</item>
+        <item>NIE</item>
+        <item>MOŻE</item>
+        <item>RACZEJ TAK</item>
+        <item>RACZEJ NIE</item>
+        <item>OCZYWIŚCIE</item>
+        <item>NIE DZISIAJ</item>
+        <item>GWIAZDY MÓWIĄ TAK</item>
+        <item>GWIAZDY MÓWIĄ NIE</item>
+        <item>LEPIEJ POCZEKAJ</item>
+        <item>ŚMIAŁO</item>
+        <item>POTRZĄŚNIJ MOCNIEJ</item>
+    </string-array>
+</resources>

@@ -1,0 +1,16 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+*.apk
+
+# signing
+*.jks
+*.keystore
+keystore.properties
+
+# Nothing's SDK must not be redistributed, see README
+app/libs/*.aar

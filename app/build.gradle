@@ -1,0 +1,35 @@
+plugins { id "com.android.application" }
+
+// Release signing: local.properties may contain signing=/path/to/keystore.properties (never committed).
+def props = { File f -> def p = new Properties(); if (f.exists()) f.withInputStream { p.load(it) }; p }
+def signingPath = props(rootProject.file("local.properties")).getProperty("signing")
+def signing = signingPath ? props(new File(signingPath)) : new Properties()
+
+android {
+    namespace "io.github.daros134.dotarcade"
+    compileSdk 35
+    defaultConfig {
+        applicationId "io.github.daros134.dotarcade"
+        minSdk 34
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    if (signing.storeFile) signingConfigs {
+        release {
+            storeFile new File(new File(signingPath).parentFile, signing.storeFile)
+            storePassword signing.storePassword
+            keyAlias signing.keyAlias
+            keyPassword signing.storePassword
+        }
+    }
+    buildTypes {
+        debug { applicationIdSuffix ".debug" }
+        release { if (signing.storeFile) signingConfig signingConfigs.release }
+    }
+}
+dependencies { implementation files("libs/glyph-matrix-sdk-2.0.aar") }

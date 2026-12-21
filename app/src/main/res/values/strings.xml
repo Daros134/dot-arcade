@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name" translatable="false">Dot Arcade</string>
+    <string name="toy_summary">Motion toys for your Glyph Matrix</string>
+
+    <string name="games">Games</string>
+    <string name="toys">Toys</string>
+    <string name="settings">Settings</string>
+    <string name="play">Play on Glyph Matrix</string>
+    <string name="stop">Stop</string>
+    <string name="stop_playing">Stop %1$s</string>
+    <string name="name_best">%1$s · best %2$d</string>
+    <string name="channel">Playing on Glyph Matrix</string>
+    <string name="now_playing">%1$s is on your Glyph Matrix</string>
+    <string name="unsupported">Games run on Nothing Phone (4a) Pro only. On this phone you can just browse the previews.</string>
+
+    <string name="use_always_on">Use as Always-on toy</string>
+    <string name="is_always_on">✓ Chosen as Always-on toy</string>
+    <string name="always_on_changed">Always-on toy: %1$s</string>
+    <string name="always_on_title">One more step</string>
+    <string name="always_on_steps">%1$s is saved. Now choose Dot Arcade as your Always-on Glyph Toy in the Nothing settings.\n\nThe toy runs all the time, so it uses more battery.</string>
+    <string name="always_on_path">Settings > Glyph Interface > Flip to Glyph > Always-on Glyph Toy</string>
+    <string name="open_settings">Open settings</string>
+    <string name="open_always_on">Always-on Glyph Toy settings</string>
+    <string name="later">Later</string>
+
+    <string name="brightness">Brightness</string>
+    <string name="vibration">Vibration in games and toys</string>
+    <string name="source">Source code on GitHub</string>
+    <string name="about">Dot Arcade %1$s\nA free hobby project, not affiliated with Nothing. No ads, no tracking, no internet access.</string>
+
+    <string name="how_to_play">How to play</string>
+    <string name="how_to_play_text">1. Pick a game and tap Play.\n2. Turn the phone over so the Glyph Matrix faces you.\n3. Shake it. After 3-2-1, tilt the phone to steer.\n4. When it\'s over you\'ll see your score. Shake again for another round.\n5. Done? Tap Stop, and your usual Always-on toy comes back.\n\nHold the phone comfortably during the countdown: that becomes the neutral position.</string>
+    <string name="got_it">Got it</string>
+
+    <string name="meteors">Meteors</string>
+    <string name="meteors_help">Tilt left and right to dodge the falling meteors.</string>
+    <string name="catcher">Catcher</string>
+    <string name="catcher_help">Catch the dots, avoid the blinking crosses. Three missed dots end the game.</string>
+    <string name="snake">Snake</string>
+    <string name="snake_help">Eat the dots and don\'t run into yourself. Edges wrap around.</string>
+    <string name="maze">Maze</string>
+    <string name="maze_help">Reach the blinking exit before time runs out. Every maze adds 5 seconds.</string>
+    <string name="chase">Chase</string>
+    <string name="chase_help">Collect the dots and run from the cross. At 8 points a second one joins in.</string>
+    <string name="bricks">Bricks</string>
+    <string name="bricks_help">Bounce the ball and knock down the wall. You have three balls.</string>
+    <string name="flutter">Flutter</string>
+    <string name="flutter_help">Briefly tilt the top away from you to flap. Fly through the gaps.</string>
+    <string name="tunnel">Tunnel</string>
+    <string name="tunnel_help">Stay inside the corridor. It keeps getting faster.</string>
+    <string name="echo">Echo</string>
+    <string name="echo_help">Memorise the arrows, then repeat them: tilt the edge each arrow points to downwards. Return to the middle between moves.</string>
+    <string name="safe">Safe</string>
+    <string name="safe_help">Turn the phone like a dial. The right digit clicks harder: hold it for a second. Needs vibration.</string>
+    <string name="hoops">Hoops</string>
+    <string name="hoops_help">Tilt to aim, shake to shoot. Three misses end the game.</string>
+    <string name="paint">Paint</string>
+    <string name="paint_help">Light up every LED before time runs out and stay away from the crosses.</string>
+
+    <string name="ball">Ball</string>
+    <string name="ball_help">Tilt the phone to roll the ball around.</string>
+    <string name="sand">Sand</string>
+    <string name="sand_help">Tilt the phone and watch the grains fall.</string>
+    <string name="water">Water</string>
+    <string name="water_help">Tilt the phone to make it slosh.</string>
+    <string name="collector">Collector</string>
+    <string name="collector_help">Roll the ball into the dots. It never ends and you can\'t lose.</string>
+    <string name="dice">Dice</string>
+    <string name="dice_help">Shake to roll.</string>
+    <string name="spinner">Spinner</string>
+    <string name="spinner_help">Turn the phone quickly like a steering wheel to spin it.</string>
+    <string name="hourglass">Hourglass</string>
+    <string name="hourglass_help">Runs for 1, 3, 5 or 10 minutes. Shake to change the time, flip to start over.</string>
+    <string name="level">Spirit level</string>
+    <string name="level_help">Works flat and upright. Shake to see the angle in degrees.</string>
+    <string name="newton">Newton\'s cradle</string>
+    <string name="newton_help">Tilt or shake to set the balls in motion.</string>
+    <string name="pet">Pet</string>
+    <string name="pet_help">Falls asleep when left alone and wakes up when lifted. Don\'t shake it too hard!</string>
+    <string name="oracle">Oracle</string>
+    <string name="oracle_help">Think of a question and shake for an answer.</string>
+    <string name="fireworks">Fireworks</string>
+    <string name="fireworks_help">Shake to launch. The harder you shake, the bigger the burst.</string>
+
+    <!-- Shown on the matrix in capitals -->
+    <string-array name="oracle_answers">
+        <item>YES</item>
+        <item>NO</item>
+        <item>MAYBE</item>
+        <item>PROBABLY</item>
+        <item>PROBABLY NOT</item>
+        <item>OF COURSE</item>
+        <item>NOT TODAY</item>
+        <item>THE STARS SAY YES</item>
+        <item>THE STARS SAY NO</item>
+        <item>I WOULD WAIT</item>
+        <item>GO FOR IT</item>
+        <item>SHAKE HARDER</item>
+    </string-array>
+</resources>
